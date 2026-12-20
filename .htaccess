@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Arahkan seluruh request /api/... ke api/index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^api(/.*)?$ api/index.php [L,QSA]

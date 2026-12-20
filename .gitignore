@@ -1,0 +1,5 @@
+# Ignore local secrets & environment files (API key must NEVER be committed/submitted)
+.env
+config/ai.local.php
+config/database.local.php
+*.log

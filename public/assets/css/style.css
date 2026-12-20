@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --clinic-primary: #0f766e;
+    --clinic-primary-light: #14b8a6;
+    --clinic-bg: #f1f5f9;
+    --clinic-surface: #ffffff;
+    --clinic-text: #0f172a;
+    --clinic-muted: #64748b;
+}
+
+body {
+    background-color: var(--clinic-bg);
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--clinic-text);
+}
+
+/* Navbar */
+.clinic-navbar {
+    background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+    box-shadow: 0 4px 20px rgba(15, 118, 110, 0.18);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.2px;
+}
+
+.brand-icon-box {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+}
+
+/* Stat Cards */
+.stat-card {
+    background: var(--clinic-surface);
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.07);
+}
+
+.stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+/* Nav Pills */
+.clinic-tabs .nav-link {
+    color: var(--clinic-muted);
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.55rem 1.1rem;
+    transition: all 0.15s ease;
+}
+
+.clinic-tabs .nav-link.active {
+    background-color: var(--clinic-primary);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(15, 118, 110, 0.25);
+}
+
+/* Cards */
+.clinic-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    overflow: hidden;
+}
+
+.clinic-card .card-header {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Queue Cards */
+.queue-card {
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #cbd5e1;
+    border-radius: 14px;
+    background: #ffffff;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.queue-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.queue-card.urgency-darurat {
+    border-left-color: #e11d48;
+    background: linear-gradient(to right, #fff1f2 0%, #ffffff 35%);
+}
+
+.queue-card.urgency-sedang {
+    border-left-color: #f59e0b;
+    background: linear-gradient(to right, #fffbeb 0%, #ffffff 35%);
+}
+
+.queue-card.urgency-rendah {
+    border-left-color: #10b981;
+}
+
+.badge-urgency-darurat {
+    background-color: #ffe4e6;
+    color: #be123c;
+    border: 1px solid #fecdd3;
+    font-weight: 700;
+}
+
+.badge-urgency-sedang {
+    background-color: #fef3c7;
+    color: #b45309;
+    border: 1px solid #fde68a;
+    font-weight: 700;
+}
+
+.badge-urgency-rendah {
+    background-color: #d1fae5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+    font-weight: 700;
+}
+
+.pulse-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #e11d48;
+    margin-right: 5px;
+    animation: pulse-ring 1.4s infinite;
+}
+
+@keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.6); }
+    70% { box-shadow: 0 0 0 6px rgba(225, 29, 72, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0); }
+}
+
+/* Form & Steps */
+.step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ccfbf1;
+    color: #0f766e;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-right: 6px;
+}
+
+.btn-ai-triage {
+    background: linear-gradient(135deg, #4f46e5 0%, #0d9488 100%);
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.55rem 1rem;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
+    transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.btn-ai-triage:hover {
+    color: #fff;
+    opacity: 0.94;
+    transform: translateY(-1px);
+}
+
+.btn-clinic-primary {
+    background-color: var(--clinic-primary);
+    border-color: var(--clinic-primary);
+    color: #fff;
+    border-radius: 10px;
+}
+
+.btn-clinic-primary:hover {
+    background-color: #115e59;
+    border-color: #115e59;
+    color: #fff;
+}
+
+.pet-search-results {
+    max-height: 210px;
+    overflow-y: auto;
+    border-radius: 10px;
+}
+
+.pet-item-btn {
+    cursor: pointer;
+    transition: background-color 0.12s ease;
+}
+
+.pet-item-btn.active {
+    background-color: #f0fdfa;
+    border-color: #0d9488;
+    color: #0f766e;
+}
+
+/* Login Page */
+.login-bg {
+    background: linear-gradient(135deg, #0f766e 0%, #115e59 50%, #134e4a 100%);
+}
+
+.login-card {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+}
+
+.demo-cred-btn {
+    cursor: pointer;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    padding: 6px 10px;
+    background: #f8fafc;
+    transition: all 0.12s ease;
+}
+
+.demo-cred-btn:hover {
+    background: #f0fdfa;
+    border-color: #0d9488;
+}
+
+/* Clinic Logo */
+.clinic-logo-nav {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #fff;
+    padding: 2px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.clinic-logo-login {
+    width: 112px;
+    height: 112px;
+    object-fit: contain;
+    border-radius: 18px;
+    background: #fff;
+    padding: 4px;
+    box-shadow: 0 8px 24px rgba(15, 118, 110, 0.18);
+}
+
+/* Animated Clinic Promo Banner (Ken Burns Video-like Motion) */
+.promo-banner-wrap {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(15, 118, 110, 0.16);
+    border: 1px solid #ccfbf1;
+}
+
+.promo-slide {
+    position: relative;
+    color: #fff;
+    min-height: 185px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: #0f766e;
+}
+
+.promo-bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    z-index: 0;
+    will-change: transform;
+}
+
+.promo-kenburns-a {
+    animation: ken-burns-a 12s ease-in-out infinite alternate;
+}
+
+.promo-kenburns-b {
+    animation: ken-burns-b 12s ease-in-out infinite alternate;
+}
+
+@keyframes ken-burns-a {
+    0%   { transform: scale(1.0) translate(0%, 0%); }
+    100% { transform: scale(1.12) translate(-2%, -2%); }
+}
+
+@keyframes ken-burns-b {
+    0%   { transform: scale(1.1) translate(-2%, 0%); }
+    100% { transform: scale(1.0) translate(2%, -1%); }
+}
+
+.promo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.84) 0%, rgba(15, 118, 110, 0.68) 48%, rgba(15, 118, 110, 0.15) 100%);
+    z-index: 1;
+}
+
+.promo-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 1.5rem 2rem;
+}
+
+.promo-logo-badge {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 16px;
+    background: #fff;
+    padding: 4px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    animation: float-slow 3.5s ease-in-out infinite;
+}
+
+@keyframes float-slow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+}
+
+/* Running Ticker */
+.clinic-ticker {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.82rem;
+    padding: 0.45rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+}
+
+.clinic-ticker-track {
+    display: inline-block;
+    padding-left: 100%;
+    animation: ticker-scroll 28s linear infinite;
+}
+
+.clinic-ticker:hover .clinic-ticker-track {
+    animation-play-state: paused;
+}
+
+@keyframes ticker-scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+/* Animasi Hewan */
+.promo-animals {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.animal-bubble {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(4px);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.anim-hop {
+    animation: animal-hop 2.2s ease-in-out infinite;
+}
+
+.anim-wiggle {
+    animation: animal-wiggle 2.6s ease-in-out infinite;
+}
+
+.anim-float {
+    animation: float-slow 3s ease-in-out infinite;
+}
+
+.anim-delay-1 { animation-delay: 0.3s; }
+.anim-delay-2 { animation-delay: 0.6s; }
+.anim-delay-3 { animation-delay: 0.9s; }
+
+@keyframes animal-hop {
+    0%, 100% { transform: translateY(0) scale(1); }
+    45% { transform: translateY(-8px) scale(1.06); }
+    65% { transform: translateY(-3px) scale(1.02); }
+}
+
+@keyframes animal-wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+}
+
+.species-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: #f1f5f9;
+    font-size: 1.15rem;
+    margin-right: 6px;
+    transition: transform 0.2s ease;
+}
+
+.queue-card:hover .species-avatar {
+    transform: scale(1.15) rotate(-6deg);
+}
+
+

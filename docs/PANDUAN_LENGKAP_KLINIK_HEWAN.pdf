@@ -1,0 +1,122 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 5743 >>
+stream
+BT /F2 16 Tf 0.05 0.43 0.99 rg 48 792 Td (PANDUAN LENGKAP APLIKASI KLINIK HEWAN) Tj ET
+BT /F1 9.5 Tf 0.35 0.40 0.47 rg 48 772 Td (Studi Kasus 1: Klinik Hewan | UAP Pemrograman API \(PHP, MySQL, REST API & AI OmniRoute\)) Tj ET
+0.05 0.43 0.99 RG 1.5 w 48 758 m 547 758 l S
+BT /F2 12 Tf 0.04 0.36 0.84 rg 48 736 Td (1. Gambaran Umum Aplikasi) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 720 Td (Aplikasi ini dibuat untuk menggantikan pencatatan antrean dan riwayat pasien klinik) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 706.5 Td (hewan yang sebelumnya menggunakan buku kertas. Sistem dibangun dengan PHP 8+, MySQL) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 693.0 Td (\(PDO\), REST API JSON, dan integrasi AI OmniRoute di sisi server.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 675.5 Td (Fitur yang DITOLAK / TIDAK DIBUAT \(sesuai keputusan akhir percakapan\):) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 658.0 Td (- Pembayaran QR, cetak struk, dan laporan keuangan bulanan \(masih pakai mesin kasir) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 645.0 Td (  lama\).) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 630.0 Td (- Notifikasi WhatsApp otomatis ke pemilik hewan \(ditunda ke tahap berikutnya\).) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 615.0 Td (- Hapus data kunjungan / DELETE \(dilarang untuk menjaga bukti riwayat; diganti status) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 602.0 Td (  'batal'\).) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 587.0 Td (- Akses/login untuk pemilik hewan \(aplikasi khusus untuk petugas klinik\).) Tj ET
+BT /F2 12 Tf 0.04 0.36 0.84 rg 48 566.0 Td (2. Penjelasan Lengkap Setiap Role & Akun Login) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 550.0 Td (Pada basis data \(tabel users\), kolom role memiliki 3 pilihan: petugas, dokter, dan) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 536.5 Td (admin. Pemilik hewan tidak memiliki akun dan tidak dapat mengakses aplikasi.) Tj ET
+BT /F2 10.5 Tf 0.12 0.16 0.22 rg 48 516.0 Td (A. Role: petugas \(Resepsionis\)) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 502.0 Td (- Username: carol   |   Password: CarolKlinik#26   |   Nama: Carol \(Resepsionis\)) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 487.0 Td (- Tugas: Login ke sistem; mencari pasien lama berdasarkan nama hewan atau nomor HP) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 474.0 Td (  pemilik; melihat riwayat kunjungan; menambah data hewan baru; mendaftarkan kunjungan) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 461.0 Td (  dengan keluhan pemilik; memanggil AI Triase; memeriksa hasil AI sebelum menyimpan ke) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 448.0 Td (  antrean; serta menandai kunjungan salah input sebagai 'batal'.) Tj ET
+BT /F2 10.5 Tf 0.12 0.16 0.22 rg 48 430.0 Td (B. Role: dokter \(Dokter Hewan\)) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 416.0 Td (- Username: steve   |   Password: SteveDokter#26   |   Nama: drh. Steve) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 401.0 Td (- Tugas: Login ke sistem; memantau antrean aktif di layar \(kasus darurat di paling) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 388.0 Td (  atas\); meninjau atau mengubah tingkat urgensi bila perlu; mengubah status kunjungan) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 375.0 Td (  \(menunggu -> diperiksa -> selesai atau batal\); serta melihat riwayat keluhan pasien.) Tj ET
+BT /F2 10.5 Tf 0.12 0.16 0.22 rg 48 357.0 Td (C. Role: admin \(Administrator\)) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 343.0 Td (- Akun bawaan: belum di-seed di schema.sql \(disiapkan di ENUM database untuk) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 330.0 Td (  pengelolaan sistem/akun pada pengembangan lanjutan\).) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 315.0 Td (Catatan Teknis: Saat ini role 'petugas' dan 'dokter' mengakses dashboard yang sama agar) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 301.5 Td (fleksibel membantu satu sama lain. Namun nilai role sudah tersimpan di) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 288.0 Td ($_SESSION['user']['role'] sehingga pembatasan aksi khusus dokter dapat ditambahkan) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 274.5 Td (dengan mudah.) Tj ET
+BT /F2 12 Tf 0.04 0.36 0.84 rg 48 251.0 Td (3. Kegunaan & Cara Kerja Fitur AI Triase \(OmniRoute\)) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 235.0 Td (Fitur AI pada aplikasi ini BUKAN chatbot tanya-jawab bebas, melainkan Asisten AI Triase) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 48 221.5 Td (pada form Daftarkan Kunjungan \(tombol 'Ringkas & Usulkan Urgensi \(AI OmniRoute\)'\).) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 204.0 Td (- Kegunaan 1 - Meringkas Keluhan: Mengubah keluhan pemilik yang panjang menjadi 1-2) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 191.0 Td (  kalimat singkat dan jelas.) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 176.0 Td (- Kegunaan 2 - Mengusulkan Urgensi: Menyarankan tingkat urgensi: rendah \(potong) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 163.0 Td (  kuku/vaksin\), sedang \(lemas/muntah/nafsu makan turun\), atau darurat \(kejang/sesak) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 150.0 Td (  napas/perdarahan/keracunan\).) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 135.0 Td (- Batasan Ketat: System prompt pada AiController.php melarang AI memberi diagnosis) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 122.0 Td (  penyakit dan melarang menyebut nama obat/dosis.) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 107.0 Td (- Human-in-the-Loop: Hasil AI hanya usulan; petugas/dokter wajib memeriksa dan dapat) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 94.0 Td (  mengubah ringkasan maupun urgensi sebelum disimpan.) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 79.0 Td (- Keamanan API Key: Key dan nama model disimpan di .env atau config/ai.local.php) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 66.0 Td (  \(diabaikan .gitignore\), hanya dipakai di server PHP, tidak pernah dikirim ke) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3238 >>
+stream
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 792 Td (  JavaScript browser.) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 777 Td (- Graceful Fallback: Jika AI gagal, lambat/timeout \(15 detik\), atau key belum diisi,) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 764 Td (  sistem menampilkan pesan peringatan dan pendaftaran tetap bisa dilanjutkan secara) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 751 Td (  manual.) Tj ET
+BT /F2 12 Tf 0.04 0.36 0.84 rg 48 730 Td (4. Cara Kerja Sistem Secara Menyeluruh) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 714 Td (- Autentikasi Petugas: Login memakai password_verify\(\) \(bcrypt\) dan session cookie) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 701 Td (  HttpOnly.) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 686 Td (- Pencarian Pasien & Riwayat: GET /api/pets?q=... mencari berdasarkan nama hewan atau) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 673 Td (  no. HP pemilik. GET /api/pets/{id}/visits menampilkan seluruh riwayat kunjungan) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 660 Td (  beserta status akhir.) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 645 Td (- Aturan Urutan Antrean: GET /api/visits/queue mengurutkan dengan SQL: ORDER BY \(CASE) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 632 Td (  WHEN urgency = 'darurat' THEN 0 ELSE 1 END\) ASC, visit_date ASC, id ASC. Artinya:) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 619 Td (  darurat selalu di paling atas, sedangkan sedang dan rendah tetap sesuai urutan) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 606 Td (  datang \(FIFO\) tanpa saling menyalip.) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 591 Td (- Siklus Status & Larangan Hapus: Status awal 'menunggu', diubah menjadi 'diperiksa',) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 578 Td (  lalu 'selesai' atau 'batal'. Kunjungan 'selesai' dan 'batal' hilang dari antrean) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 565 Td (  aktif tetapi tetap tersimpan di riwayat. Tidak ada endpoint DELETE.) Tj ET
+BT /F2 12 Tf 0.04 0.36 0.84 rg 48 544 Td (5. Daftar 10 Endpoint REST API) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 528 Td (- POST /api/auth/login           : Login petugas dan membuat sesi) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 513 Td (- POST /api/auth/logout          : Logout dan menghapus sesi) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 498 Td (- GET  /api/auth/me              : Cek profil petugas yang sedang login) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 483 Td (- GET  /api/pets?q=...           : Cari pasien \(nama hewan / no. HP pemilik\)) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 468 Td (- POST /api/pets                 : Tambah data hewan & pemilik baru) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 453 Td (- GET  /api/pets/{id}/visits     : Lihat detail hewan & riwayat kunjungannya) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 438 Td (- GET  /api/visits/queue         : Ambil antrean aktif \(darurat atas, lainnya FIFO\)) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 423 Td (- POST /api/visits               : Daftarkan kunjungan baru ke antrean) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 408 Td (- PATCH /api/visits/{id}/status  : Ubah status \(menunggu/diperiksa/selesai/batal\)) Tj ET
+BT /F1 9.8 Tf 0.12 0.16 0.22 rg 58 393 Td (- POST /api/ai/triage            : Ringkas keluhan & usul urgensi via OmniRoute) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000006012 00000 n 
+0000006148 00000 n 
+0000009438 00000 n 
+0000009574 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+9623
+%%EOF
